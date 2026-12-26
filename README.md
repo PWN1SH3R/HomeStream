@@ -136,7 +136,14 @@ In Navidrome, go to **Settings > Players** and ensure **Report Real Path** is en
 1. Install a current version of **Android Studio** with the Android SDK.
 2. Clone this repository and open the `HomeStream` project folder so Gradle syncs.
 3. Connect a device with USB debugging enabled (or start an emulator) and click **Run**.
+Markdown
 
+## Screenshots
+
+| Home | Now Playing | Search | Stats |
+| :---: | :---: | :---: | :---: |
+| ![Home](screenshots/home.png) | ![Now Playing](screenshots/nowplaying.png) | ![Search](screenshots/search.png) | ![Stats](screenshots/stats.png) |
+| ![Home Alt](screenshots/home1.png) | ![Recap](screenshots/recap.png) | ![Search Alt](
 ## Credits & Licenses
 - Bundled Manrope fonts are distributed under the SIL Open Font License (see `FONT_LICENSE.txt`).
 - Add a root `LICENSE` file (such as MIT or Apache-2.0) before publishing binary releases if you haven't already.
