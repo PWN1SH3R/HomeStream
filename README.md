@@ -62,3 +62,81 @@ HomeStream is **only the Android client**. It does not include music files or ho
 ```bash
 mkdir -p ~/navidrome
 cd ~/navidrome
+Example `docker-compose.yml`:
+
+```yaml
+services:
+  navidrome:
+    image: deluan/navidrome:latest
+    container_name: navidrome
+    restart: unless-stopped
+    ports:
+      - "4533:4533"
+    environment:
+      ND_MUSICFOLDER: /music
+      ND_DATAFOLDER: /data
+      ND_LOGLEVEL: info
+      ND_DEFAULTREPORTREALPATH: "true"
+    volumes:
+      - /srv/music:/music:ro
+      - ./data:/data
+```
+
+3. Replace `/srv/music` with your actual music folder path, then start Navidrome:
+
+```bash
+docker compose up -d
+```
+
+4. Open `http://<linux-ip>:4533` in a browser and create your admin account.
+
+### Option B: Linux (Native Binary)
+1. Download the latest Linux release tarball from the official Navidrome releases page.
+2. Extract it and place the `navidrome` binary in `/usr/local/bin` (or a local folder).
+3. Create a config file (e.g. `navidrome.toml`) setting `MusicFolder` and `DataFolder`, then run:
+
+```bash
+navidrome --configfile /path/to/navidrome.toml
+```
+
+### Option C: Windows (Docker Desktop — Recommended)
+1. Install **Docker Desktop** for Windows and enable WSL 2 backend support.
+2. Create a folder (for example `C:\Navidrome`) and place your `docker-compose.yml` inside it.
+3. Update the volume path to match your Windows music folder (for example `D:\Music:/music:ro`).
+4. Open PowerShell or Command Prompt in `C:\Navidrome` and run:
+
+```powershell
+docker compose up -d
+```
+
+5. Open `http://localhost:4533` (or `http://<windows-lan-ip>:4533` from other devices) to finish setup.
+
+### Option D: Windows (Native Binary)
+1. Download the Windows `amd64` `.zip` from Navidrome's releases and extract it to `C:\Navidrome\`.
+2. Create `navidrome.toml` in that folder with your `MusicFolder` and `DataFolder` paths.
+3. Run `navidrome.exe` from Command Prompt or PowerShell (or register it as a service/scheduled task if you want auto-start on boot).
+
+### Organising Messy Folders First
+If your existing library isn't sorted into `Genre/Artist/Song`, `server/organise.py` can generate a sorted copy without touching your originals (requires Python and `ffmpeg`):
+
+```bash
+python3 server/organise.py /srv/music /srv/music-sorted          # preview
+python3 server/organise.py /srv/music /srv/music-sorted --apply  # make the copy
+```
+
+### Navidrome Player Setting
+In Navidrome, go to **Settings > Players** and ensure **Report Real Path** is enabled for HomeStream (the Docker Compose example above enables `ND_DEFAULTREPORTREALPATH` by default).
+
+## Networking & Security
+- Prefer **HTTPS** (via a reverse proxy) or a private mesh network like **Tailscale** for remote access.
+- Avoid signing in over plain `http://` across untrusted or public networks.
+- If using a local/Tailscale IP over HTTP on Android, verify your network/cleartext policy matches your deployment setup.
+
+## Build from Source
+1. Install a current version of **Android Studio** with the Android SDK.
+2. Clone this repository and open the `HomeStream` project folder so Gradle syncs.
+3. Connect a device with USB debugging enabled (or start an emulator) and click **Run**.
+
+## Credits & Licenses
+- Bundled Manrope fonts are distributed under the SIL Open Font License (see `FONT_LICENSE.txt`).
+- Add a root `LICENSE` file (such as MIT or Apache-2.0) before publishing binary releases if you haven't already.
