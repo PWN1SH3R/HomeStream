@@ -1,6 +1,6 @@
 # HomeStream
 
-A local-first Android music player for your own **Navidrome** server. No ads, no subscriptions, and no cloud lock-in—just your music, streamed from hardware you control[cite: 7, 8].
+A local-first Android music player for your own **Navidrome** server. No ads, no subscriptions, and no cloud lock-in—just your music, streamed from hardware you control
 
 HomeStream is **only the Android client**. It does not include music files or host a server; you bring your own Navidrome instance.
 
