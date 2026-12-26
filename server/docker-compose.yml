@@ -1,0 +1,26 @@
+# Navidrome: the music server your app talks to.
+#
+# On the Ubuntu laptop:
+#   1. Put your music in /srv/music (or change the path below).
+#   2. Run:  docker compose up -d
+#   3. Open http://<laptop-ip>:4533 once to create your admin account.
+#
+# Then install Tailscale on the laptop and your phone, and use the laptop's Tailscale
+# address (100.x.y.z) as the "Server address" in the app: http://100.x.y.z:4533
+
+services:
+  navidrome:
+    image: deluan/navidrome:latest
+    container_name: navidrome
+    restart: unless-stopped
+    user: "1000:1000" # run `id` on the laptop; change if your user isn't 1000
+    ports:
+      - "4533:4533"
+    environment:
+      ND_SCANSCHEDULE: 1h
+      ND_SUBSONIC_DEFAULTREPORTREALPATH: "true" # the app reads Genre/Artist from the folders
+      ND_LOGLEVEL: info
+      ND_SESSIONTIMEOUT: 24h
+    volumes:
+      - ./data:/data
+      - /srv/music:/music:ro

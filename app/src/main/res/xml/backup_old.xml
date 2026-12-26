@@ -1,0 +1,1 @@
+<full-backup-content><include domain="database" path="."/><include domain="file" path="datastore/user_prefs.preferences_pb"/><include domain="sharedpref" path="me.xml"/></full-backup-content>
