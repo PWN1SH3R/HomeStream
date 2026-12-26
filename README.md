@@ -146,4 +146,4 @@ Markdown
 | ![Home Alt](screenshots/home1.png) | ![Recap](screenshots/recap.png) | ![Search Alt](
 ## Credits & Licenses
 - Bundled Manrope fonts are distributed under the SIL Open Font License (see `FONT_LICENSE.txt`).
-- Add a root `LICENSE` file (such as MIT or Apache-2.0) before publishing binary releases if you haven't already.
+
