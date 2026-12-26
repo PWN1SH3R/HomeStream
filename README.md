@@ -59,7 +59,7 @@ HomeStream is **only the Android client**. It does not include music files or ho
 1. Install Docker Engine and the Compose plugin on your Linux host (Debian/Ubuntu/Kali/etc.).
 2. Create a Navidrome directory and copy `server/docker-compose.yml` (or use the standard Navidrome service definition):
 
-bash
+''' bash
 mkdir -p ~/navidrome
 cd ~/navidrome
 Example `docker-compose.yml`:
