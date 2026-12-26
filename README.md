@@ -1,4 +1,6 @@
 # HomeStream
+[![Download APK](https://shields.io)](https://github.com)
+
 
 A local-first Android music player for your own **Navidrome** server. No ads, no subscriptions, and no cloud lock-in—just your music, streamed from hardware you control
 
