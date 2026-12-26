@@ -1,41 +1,64 @@
 # HomeStream
 
-An Android music player for your own Navidrome server. No ads and no subscription: your music, streamed from your machine.
+A local-first Android music player for your own **Navidrome** server. No ads, no subscriptions, and no cloud lock-in—just your music, streamed from hardware you control[cite: 7, 8].
 
-HomeStream is only the app. It doesn't include any music or a hosted server, so you need your own Navidrome.
+HomeStream is **only the Android client**. It does not include music files or host a server; you bring your own Navidrome instance.
 
 ## Features
 
-### Playback
-- Background playback with notification and lock-screen controls
-- Queue, repeat, endless radio, and fades between songs
-- Equaliser, volume levelling (ReplayGain), playback speed, and sleep timer
-- Lyrics, section looping, and driving mode
+### Playing Music
+- Background playback with notification and lock-screen controls, plus a home screen widget
+- Mini player and full Now Playing screen with swipe gestures
+- Queue, play next, repeat, shuffle all, Surprise me, and endless radio
+- Fades between songs, volume levelling (ReplayGain), and playback speed control
+- 15-band equaliser with presets and APO / AutoEq import
+- Sleep timer and autoplay next
+- Lyrics support (requires matching `.lrc` files)
 
-### Discovery
-- Home shelves, daily mixes, and smart playlists
-- Typo-tolerant search
-- Recommendations that learn from your listening, with "Why this song?"
+### Your Library
+- Browse songs, artists, genres, and liked songs with typo-tolerant search and recent searches
+- Custom playlists, smart playlists, and a saved monthly Top 50
+- Pin songs, hide tracks, or block artists
+- Offline cover art caching (audio streams from your server)
 
-### Your stats
-- Time listened, streaks, top songs and artists, monthly and yearly recaps
-- Listening history is kept on your phone (Android's own backup may include it)
+### Recommendations
+- Home shelves, 48-hour auto mixes, Discover Mix, My Supermix, and Replay Mix
+- "Why this song?" explanations and a variety setting
 
-### Look and fun
-- Several themes, live audio visualiser, and a home screen widget
-- Ratings, song notes, tap tempo, torch and vibration to the beat
+### Stats & Analytics
+- Time listened, play counts, skip rate, and streaks
+- Charts, listening heatmap, leaderboards, and top songs/artists
+- Monthly and yearly recaps plus persistent local listening history
+
+### Now Playing Extras
+- Live visualiser in three styles, plus full-screen mode with shake-to-skip and colour choices
+- Driving mode, section looping, and 10-second skips
+- Double-tap to like, ratings, song notes, and tap tempo
+- Bookmarks, restart song, random jump, and song end time
+- Share or copy a song, or share a moment
+- Quick lookup for lyrics, artist info, or YouTube
+- Torch or vibration synced to the beat, plus fade-out-and-pause
+- Volume, mute, and Bluetooth shortcuts
+
+### Personalisation
+- Themes, animated colour backgrounds, and custom greetings
 
 ## Requirements
-- Android 8.0 or newer
-- A Navidrome server (other Subsonic servers are untested)
+- **Android:** Android 8.0 or newer
+- **Server:** A Navidrome server (other Subsonic-compatible servers are untested)
+- **Folder layout:** `Genre/Artist/Song` (HomeStream reads genre and artist structure from these folders; see `server/organise.py` if your library is unsorted)
 
-## Install
-Download the APK from the Releases page, open it on your phone, and allow the install when Android asks.
+## Install the App
+1. Download the APK from the **Releases** page.
+2. Open the file on your Android device and allow installation from unknown sources when prompted.
+3. Open HomeStream and enter your Navidrome server URL, username, and password.
 
-## Server setup
-Sort your music into `Genre/Artist/Song` folders. HomeStream reads genre and artist from these.
+## Setting Up Navidrome
 
-Run Navidrome. If you don't have it yet, `server/docker-compose.yml` is an example: change `/srv/music` to your music folder, then run:
+### Option A: Linux (Docker Compose — Recommended)
+1. Install Docker Engine and the Compose plugin on your Linux host (Debian/Ubuntu/Kali/etc.).
+2. Create a Navidrome directory and copy `server/docker-compose.yml` (or use the standard Navidrome service definition):
 
 ```bash
-docker compose up -d
+mkdir -p ~/navidrome
+cd ~/navidrome
