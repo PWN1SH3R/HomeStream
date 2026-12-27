@@ -1,5 +1,14 @@
 # HomeStream
 
+Pick the build that matches your device:
+
+| Platform | Latest Version | Download |
+| :--- | :--- | :--- |
+| **Android Phone** | `v0.2.0` | [Download APK](https://github.com/PWN1SH3R/HomeStream/releases/tag/v0.2.0) |
+| **Tablet & Android Auto** | `v0.3.0-tablet-auto` | [Download APK](https://github.com/PWN1SH3R/HomeStream/releases/tag/v0.3.0-tablet-auto) |
+| **Android TV** | Coming soon | — |
+- 
+
 
 
 A local-first Android music player for your own **Navidrome** server. No ads, no subscriptions, and no cloud lock-in—just your music, streamed from hardware you control
@@ -157,13 +166,4 @@ Markdown
 | <img src="screenshots/settings1.png" alt="Settings Alt" width="220" /> |
 ## Credits & Licenses
 - Bundled Manrope fonts are distributed under the SIL Open Font License (see `FONT_LICENSE.txt`).## Downloads
-
-Pick the build that matches your device:
-
-| Platform | Latest Version | Download |
-| :--- | :--- | :--- |
-| **Android Phone** | `v0.2.0` | [Download APK](https://github.com/PWN1SH3R/HomeStream/releases/tag/v0.2.0) |
-| **Tablet & Android Auto** | `v0.3.0-tablet-auto` | [Download APK](https://github.com/PWN1SH3R/HomeStream/releases/tag/v0.3.0-tablet-auto) |
-| **Android TV** | Coming soon | — |
-- 
 
