@@ -141,11 +141,21 @@ In Navidrome, go to **Settings > Players** and ensure **Report Real Path** is en
 Markdown
 
 ## Screenshots
-
-| Home | Now Playing | Search | Stats |
+| Home | Home Alt | Home 2 | Now Playing |
 | :---: | :---: | :---: | :---: |
-| ![Home](screenshots/home.png) | ![Now Playing](screenshots/nowplaying.png) | ![Search](screenshots/search.png) | ![Stats](screenshots/stats.png) |
-| ![Home Alt](screenshots/home1.png) | ![Recap](screenshots/recap.png) | ![Search Alt](
+| ![Home](screenshots/home.png) | ![Home Alt](screenshots/home1.png) | ![Home 2](screenshots/home2.png) | ![Now Playing](screenshots/nowplaying.png) |
+
+| Now Playing Alt | Now Playing 2 | Search | Search Alt |
+| :---: | :---: | :---: | :---: |
+| ![Now Playing Alt](screenshots/nowplaying1.png) | ![Now Playing 2](screenshots/nowplaying2.png) | ![Search](screenshots/search.png) | ![Search Alt](screenshots/search1.png) |
+
+| Equalizer | Stats | Recap | Settings |
+| :---: | :---: | :---: | :---: |
+| ![Equalizer](screenshots/eq.png) | ![Stats](screenshots/stats.png) | ![Recap](screenshots/recap.png) | ![Settings](screenshots/settings.png) |
+
+| Settings Alt | | | |
+| :---: | :---: | :---: | :---: |
+| ![Settings Alt](screenshots/settings1.png) | | | |
 ## Credits & Licenses
 - Bundled Manrope fonts are distributed under the SIL Open Font License (see `FONT_LICENSE.txt`).
 
