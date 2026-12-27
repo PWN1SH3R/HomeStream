@@ -152,10 +152,9 @@ Markdown
 | Equalizer | Stats | Recap | Settings |
 | :---: | :---: | :---: | :---: |
 | ![Equalizer](screenshots/eq.png) | ![Stats](screenshots/stats.png) | ![Recap](screenshots/recap.png) | ![Settings](screenshots/settings.png) |
-
-| Settings Alt | | | |
-| :---: | :---: | :---: | :---: |
-| ![Settings Alt](screenshots/settings1.png) | | | |
+| Settings Alt |
+| :---: |
+| <img src="screenshots/settings1.png" alt="Settings Alt" width="220" /> |
 ## Credits & Licenses
 - Bundled Manrope fonts are distributed under the SIL Open Font License (see `FONT_LICENSE.txt`).
 
