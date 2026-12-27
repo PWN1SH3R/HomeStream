@@ -5,7 +5,7 @@ Pick the build that matches your device:
 | Platform | Latest Version | Download |
 | :--- | :--- | :--- |
 | **Android Phone** | `v0.2.0` | [Download APK](https://github.com/PWN1SH3R/HomeStream/releases/tag/v0.2.0) |
-| **Tablet & Android Auto** | `v0.3.0-tablet-auto` | [Download APK](https://github.com/PWN1SH3R/HomeStream/releases/tag/v0.3.0-tablet-auto) |
+| **Tablet & Android Auto** | `v0.3.0-tablet-auto` | [Download APK](https://github.com/PWN1SH3R/HomeStream/releases/tag/v0.1.0-tablet-auto) |
 | **Android TV** | Coming soon | — |
 - 
 
